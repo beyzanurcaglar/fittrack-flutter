@@ -63,3 +63,7 @@ test/            Unit and widget tests
 | Walking | 0.8 m and 0.04 kcal per step |
 
 Results are estimates and are not medical advice.
+
+## License
+
+The source code is available under the [MIT License](LICENSE). The images in `assets/images` are not covered by this license.
